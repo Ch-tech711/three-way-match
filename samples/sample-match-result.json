@@ -1,0 +1,37 @@
+{
+  "poNumber": "CI4PO05788",
+  "status": "partially_matched",
+  "reasons": [],
+  "itemResults": [
+    {
+      "itemCode": "11423",
+      "description": "Cheesy Spicy Veg Momos 24.0 Pieces",
+      "poQty": 50,
+      "grnQty": 50,
+      "invoiceQty": 50,
+      "reasons": []
+    },
+    {
+      "itemCode": "18003",
+      "description": "Meatigo Chicken Curry Cut Skinless Frozen 450.0 g",
+      "poQty": 120,
+      "grnQty": 30,
+      "invoiceQty": 30,
+      "reasons": []
+    },
+    {
+      "itemCode": "18004",
+      "description": "Meatigo Chicken Boneless Breast Frozen 450.0 g",
+      "poQty": 540,
+      "grnQty": 30,
+      "invoiceQty": 30,
+      "reasons": []
+    }
+  ],
+  "documents": {
+    "po": { "poNumber": "CI4PO05788" },
+    "grns": [{ "grnNumber": "CI4000020234" }],
+    "invoices": [{ "invoiceNumber": "IN25MH2504251" }]
+  },
+  "note": "Status is 'partially_matched' (not 'matched') because items 18003 and 18004 were only partially received and invoiced against the PO quantity — this is a truthful reflection of your sample PO/GRN/Invoice documents, where the full PO quantity had not yet been delivered in a single shipment."
+}

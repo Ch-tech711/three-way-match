@@ -1,0 +1,75 @@
+{
+  "info": {
+    "name": "Three-Way Match Engine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:4000" },
+    { "key": "poNumber", "value": "CI4PO05788" }
+  ],
+  "item": [
+    {
+      "name": "Upload PO",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/documents/upload",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "documentType", "value": "po", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Upload GRN",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/documents/upload",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "documentType", "value": "grn", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Upload Invoice",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/documents/upload",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "documentType", "value": "invoice", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Document by Id",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/documents/REPLACE_WITH_DOC_ID"
+      }
+    },
+    {
+      "name": "Get Match Result by PO Number",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/match/{{poNumber}}"
+      }
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health"
+      }
+    }
+  ]
+}

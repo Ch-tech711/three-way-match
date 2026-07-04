@@ -1,0 +1,12 @@
+{
+  "invoiceNumber": "IN25MH2504251",
+  "poNumber": "CI4PO05788",
+  "invoiceDate": "2026-03-24",
+  "items": [
+    { "itemCode": "11423", "description": "PSM Cheesy Spicy Vegetable Momos 24Pcs", "quantity": 50 },
+    { "itemCode": "11797", "description": "Meatigo RTC Meatigo Hot Wings 250g", "quantity": 75 },
+    { "itemCode": "18003", "description": "Meatigo Chicken Curry Cuts 450g (5%)", "quantity": 30 },
+    { "itemCode": "18004", "description": "Meatigo Chicken Boneless Breast 450g (5%)", "quantity": 30 },
+    { "itemCode": "253430", "description": "PSM Pork Plain Salami 200g", "quantity": 75 }
+  ]
+}
